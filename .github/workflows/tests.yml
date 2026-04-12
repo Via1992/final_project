@@ -9,7 +9,11 @@ jobs:
       fail-fast: false
       matrix:
         go-version: [1.24.x]
-  
+
+    env:
+      DB_SOURCE: ${{ secrets.DB_SOURCE }}
+      TODO_PORT: ${{ secrets.TODO_PORT }}
+
     steps:
     - uses: actions/checkout@v4
 
